@@ -10,6 +10,7 @@ import { ReportsView } from './views/ReportsView.js';
 import { DebtsView } from './views/DebtsView.js';
 import { DebtDetailView } from './views/DebtDetailView.js';
 import { DebtScheduleView } from './views/DebtScheduleView.js';
+import { TestView } from './views/TestView.js'
 
 // Регистрируем маршруты
 router.add('/login', LoginView);
@@ -23,6 +24,7 @@ router.add('/reports', ReportsView);
 router.add('/debts', DebtsView);
 router.add('/debt', DebtDetailView);
 router.add('/debt-schedule', DebtScheduleView);
+router.add('/test', TestView);
 
 // Запускаем роутер
 router.init();
