@@ -66,7 +66,7 @@ export class DashboardView {
         await this.loadData();
     }
 
-        async loadData() {
+    async loadData() {
         try {
             const accRes = await api.get('/accounts');
             store.set('accounts', accRes.accounts);
