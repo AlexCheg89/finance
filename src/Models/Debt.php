@@ -28,6 +28,7 @@ class Debt extends Model {
                 COALESCE(SUM(
                     CASE 
                         WHEN t.status = 'actual' 
+                        AND NOT EXISTS (SELECT 1 FROM debt_payments dp WHERE dp.transaction_id = t.id)
                         AND (t.counterparty IS NULL OR t.counterparty != 'Проценты по кредиту')
                         THEN t.amount 
                         ELSE 0 
